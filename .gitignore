@@ -1,0 +1,10 @@
+.env
+.env.*
+!.env.example
+.vercel/
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+data/
+HY-backup*.json
